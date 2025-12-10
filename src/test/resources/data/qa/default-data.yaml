@@ -1,0 +1,15 @@
+username: test
+password: pass
+CREATE_ORDER_PAYLOAD: "create_order_payload"
+CONFIRM_ORDER_PAYLOAD: "confirm_order"
+CREATE_DO_PAYLOAD: "create_do"
+CREATE_SHIPMENT: "create_shipment"
+UPDATE_SHIPMENT: "update_shipment"
+CREATE_INCOMING_PAYMENT: "create_incoming_payment"
+CANCEL_ORDER_PAYLOAD: "cancel_order"
+ORDER_SHORT_CLOSE: "order_short_close"
+REJECT_DO: "reject_do"
+DO_SHORT_CLOSE: "short_close_do"
+DO_SHORT_CLOSE_APPROVE: "do_short_close_approve"
+CREATE_ACTIVITY_SCHEDULE: "create_activity_schedule"
+Login: "Login"

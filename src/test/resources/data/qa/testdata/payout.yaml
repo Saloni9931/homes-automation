@@ -1,0 +1,35 @@
+- testCaseId: "po-7"
+  orderType: "Plant Supply"
+  sellerName: "steel 100"
+  doQuantity: 10.0
+  shipmentQuantity: 10.2
+  finalSellingPrice: 120.0
+
+- testCaseId: "oms-2774"
+  zbCreditNoteId: "1869215000012516033"
+  linkedInvoiceId: "111qwe"
+
+- testCaseId: "oms-2773"
+  zbDebitNoteId: "1869215000007258650"
+
+- testCaseId: "id-OMS_2771"
+  CREATE_ORDER_PAYLOAD: "create_order_creditRapid"
+  doQuantity: 1.0
+  shipmentQuantity: 1.0
+  finalSellingPrice: 120.0
+
+- testCaseId: "id-OMS_2790"
+  advancePercentage: 100
+  orderedQuantity: 4.0
+  finalSellingPrice: 120.0
+  doQuantity: 3.5
+  shipmentQuantity: 3.5
+  shortCloseQuantity: 0.5
+
+- testCaseId: "id-OMS_2795"
+  advancePercentage: 80
+  orderedQuantity: 4.0
+  finalSellingPrice: 120.0
+  doQuantity: 2.0
+  shipmentQuantity: 2.0
+

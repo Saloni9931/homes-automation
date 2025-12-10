@@ -1,0 +1,4 @@
+- name: "r-dash"
+  local: true
+  platform: "chrome"
+  browserRunHeadless: false

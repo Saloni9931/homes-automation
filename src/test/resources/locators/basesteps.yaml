@@ -1,0 +1,174 @@
+elements:
+  windowKeys:
+    en_US:
+      web: xpath=.//div[@class=' record-label-name']
+  windowValues:
+    en_US:
+      web: xpath=.//div[contains(@class,'record-summary-data')]
+  loader:
+    en_US:
+      web: //div[@class='loader']
+  clearSearch:
+    en_US:
+      web: css=i#cancelCriteria
+  preLoader:
+    en_US:
+      web: //*[@id='preloader']
+  rightPanel:
+    en_US:
+      web: >
+        //*[@class='zc-right-panel zc-report-adv-search'][@style='display: block;']
+  searchIcon:
+    en_US:
+      web: //*[@elname='zc-showSearchDivEl']
+  searchList:
+    en_US:
+      web: css=#searchlist
+  searchCheckbox:
+    en_US:
+      web: //div[@class=''zc-cb-checkbox''][label[contains(text(),''{0}'')]]//input
+  searchInput:
+    en_US:
+      web: //li[contains(@class,''zc-cb-checkbox-selected zc-active-search-block'')][*//label[contains(text(),''{0}'')]]//*[@class=''adv-search-textfield'']//input[@class]
+  searchDropDownListOption:
+    en_US:
+      web: //li/div[text()=''{0}'']
+  searchDropDownSelectOption:
+    en_US:
+      web: //li/div[contains(normalize-space(),''{0}'') or span[contains(normalize-space(),''{1}'')]]
+  searchIndexFirst:
+    en_US:
+      web: //ul[@class='select2-results']/li
+  searchButton:
+    en_US:
+      web: //*[@class='zc-cb-footer']//a[text()='Search']
+  totalRows:
+    en_US:
+      web: //tbody/tr[@elname='zc-reportRowEl' and (not(@class) or normalize-space(@class)='')]
+  selectRow:
+    en_US:
+      web: //tr[td[contains(text(),''{0}'')]]
+  dataWindow:
+    en_US:
+      web: //div[@class='record-summary']/div
+  popupClose:
+    en_US:
+      web: //span[@class='popupClose']
+  baseTable1:
+    en_US:
+      web: //*[@id="listReportMainContainer"]/div[1]/div/div/div/table
+  baseTable2:
+    en_US:
+      web: //*[@id="listReportMainContainer"]/div[2]/div/div/div/table
+  headerCells:
+    en_US:
+      web: xpath=.//thead/tr//th[@searchallowed='true']
+  rowCells:
+    en_US:
+      web: xpath=.//td[contains(@class,'zc-mapping-field')]
+  resetFilters:
+    en_US:
+      web: css=a[elname='zc-resetReportEl']
+  footerLoader:
+    en_US:
+      web: css=.zc-spinner-animation
+  dataWindowElement:
+    en_US:
+      web: //div[@class='record-summary']
+  columnName:
+    en_US:
+      web: //th[@displayname=''{0}'']
+  sortBy:
+    en_US:
+      web: //*[@elemname=''zc-popover-container'']//a[contains(text(),''{0}'')]
+  sortPopup:
+    en_US:
+      web: //*[@elemname='zc-popover-container']//ul[contains(@class,'zc-sortgroup-option')]
+  zbDoc3Dot:
+    en_US:
+      web: //button[contains(@class,'details-menu-item nav-link') and not(text())]
+
+  zbDoc3DotMenu:
+    en_US:
+      web: css=[ role='listbox' ]
+
+  zbDocListActionButton:
+    en_US:
+      web: //*[@role=''listbox'']//button[text()=''{0}'']
+
+  zbTextbox:
+    en_US:
+      web: //label[span[text()=''{0}'']]//parent::div//input|//*[@class=''form-group''][*//label[text()=''{1}'']]//input
+
+  zbButton:
+    en_US:
+      web: //button[text()=''{0}'']
+
+  zbActionButton:
+    en_US:
+      web: //button[text()=''{0}'']|//ul[contains(@class,''details-menu-bar actions-menu'')]//button[span[text()=''{1}'']]
+  zbCheckbox:
+    en_US:
+      web: //tr[*//a[text()=''{0}'']]//input[contains(@aria-label,''Select '')and @type=''checkbox'']
+
+  zbPopupLoader:
+    en_US:
+      web: //*[contains(@class,'modal-content ')]//button[@disabled]
+
+  zbProceedPopupClose:
+    en_US:
+      web: //*[contains(@class,'modal-content ')][*//p[contains(text(),'Executed successfully')]]//button[text()='Close']
+
+  zbProceedPopupIgnore:
+    en_US:
+      web: //*[contains(@class,'modal-content ')][*//p[contains(text(),'errors')]]//button[text()='Close']
+
+  unusedCredits:
+    en_US:
+      web: //table[contains(@class,'balance-summary')]//td[2]
+
+  zbSuccessPopup:
+    en_US:
+      web: //*[contains(@class,'message-container success')]
+
+  zbProceedPopup:
+    en_US:
+      web: //*[contains(@class,'modal-content ')][*//p[contains(text(),'Are you sure,')]]//button[@type='submit']
+
+  moreOptionsButton:
+    en_US:
+      web: //a[span[text()='More Options']]
+  exportButton:
+    en_US:
+      web: //div[@class='zc-popover-container zc-moreaction-menu-popover']//a[text()='Export']
+  xlsxOption:
+    en_US:
+      web: //div[@class='zc-popover-container zc-moreaction-menu-popover']//li//a[text()='XLSX']
+  finalExportBtn:
+    en_US:
+      web: //input[@id='zc-exp-filename']
+  finalExport:
+    en_US:
+      web: //input[@name='Export' and @value='Export']
+  conditionDropDown:
+    en_US:
+      web: //div[@class="zc-cb-checkbox"][label[contains(text(),''{0}'')]]//following-sibling::div/div/div/a
+  conditionValuePicker:
+    en_US:
+      web: //div[@class="select2-result-label" and text()=''{0}'']
+
+  zbSearchablePicklist:
+    en_US:
+      web: //*[@class=''form-group''][*//label[text()=''{0}'']]//*[@aria-controls=''acDropdownListBox'']
+
+  zbInputTextbox:
+    en_US:
+      web: css=[class='ac-search'] input
+
+  zbPicklistOptions:
+    en_US:
+      web: //*[@aria-label='Dropdown options']
+
+  zbPageTab:
+    en_US:
+      web: //ul[contains(@class,'nav-tabs')]//li//a[contains(text(),''{0}'')]
